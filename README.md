@@ -2,7 +2,7 @@
 
 A budget tracker for students. Log what you spend, give every category a monthly budget, and see how much you can spend per day until the month ends. Save towards goals and export your data to CSV.
 
-**Live demo:** _add your GitHub Pages link here_ (press **Try the demo** to explore with sample data, no account needed)
+**Live demo:** https://github.com/Halimah-16/kantong (press **Try the demo** to explore with sample data, no account needed)
 
 ## Features
 
@@ -50,7 +50,7 @@ React 18, Vite, Supabase (Postgres, Auth, Row Level Security), plain CSS, Vitest
 ### 2. Run locally
 
 ```bash
-git clone https://github.com/<your-username>/kantong.git
+git clone https://github.com/Halimah-16/kantong.git
 cd kantong
 npm install
 cp .env.example .env     # then paste your Supabase URL and anon key
