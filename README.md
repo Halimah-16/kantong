@@ -2,7 +2,7 @@
 
 A budget tracker for students. Log what you spend, give every category a monthly budget, and see how much you can spend per day until the month ends. Save towards goals and export your data to CSV.
 
-**Live demo:** https://github.com/Halimah-16/kantong (press **Try the demo** to explore with sample data, no account needed)
+Live demo: https://halimah-16.github.io/kantong/ (press **Try the demo** to explore with sample data, no account needed)
 
 ## Features
 
